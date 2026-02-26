@@ -1,0 +1,92 @@
+{
+  "name": "Box",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do box"
+    },
+    "address": {
+      "type": "string",
+      "description": "Endere\u00e7o completo"
+    },
+    "latitude": {
+      "type": "number",
+      "description": "Latitude"
+    },
+    "longitude": {
+      "type": "number",
+      "description": "Longitude"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "online",
+        "offline",
+        "maintenance"
+      ],
+      "default": "online",
+      "description": "Status operacional"
+    },
+    "price_per_hour": {
+      "type": "number",
+      "description": "Pre\u00e7o por hora em reais"
+    },
+    "amenities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Equipamentos dispon\u00edveis"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Foto do box"
+    },
+    "capacity": {
+      "type": "number",
+      "default": 1,
+      "description": "Capacidade de pessoas"
+    },
+    "light_on": {
+      "type": "boolean",
+      "default": false,
+      "description": "Status da ilumina\u00e7\u00e3o"
+    },
+    "ac_on": {
+      "type": "boolean",
+      "default": false,
+      "description": "Status do ar condicionado"
+    },
+    "ac_temp": {
+      "type": "number",
+      "default": 22,
+      "description": "Temperatura do AC"
+    },
+    "sound_on": {
+      "type": "boolean",
+      "default": false,
+      "description": "Status do som"
+    },
+    "tv_on": {
+      "type": "boolean",
+      "default": false,
+      "description": "Status da TV"
+    },
+    "operating_hours_start": {
+      "type": "string",
+      "default": "06:00",
+      "description": "Hora de abertura"
+    },
+    "operating_hours_end": {
+      "type": "string",
+      "default": "23:00",
+      "description": "Hora de fechamento"
+    }
+  },
+  "required": [
+    "name",
+    "address",
+    "price_per_hour"
+  ]
+}

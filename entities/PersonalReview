@@ -1,0 +1,39 @@
+{
+  "name": "PersonalReview",
+  "type": "object",
+  "properties": {
+    "personal_id": {
+      "type": "string",
+      "description": "ID do personal"
+    },
+    "personal_name": {
+      "type": "string",
+      "description": "Nome do personal"
+    },
+    "booking_id": {
+      "type": "string",
+      "description": "ID da reserva"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email do avaliador"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Nome do avaliador"
+    },
+    "rating": {
+      "type": "number",
+      "description": "Nota (1-5)"
+    },
+    "comment": {
+      "type": "string",
+      "description": "Coment\u00e1rio"
+    }
+  },
+  "required": [
+    "personal_id",
+    "booking_id",
+    "rating"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "PlantaoShift",
+  "type": "object",
+  "properties": {
+    "box_id": {
+      "type": "string",
+      "description": "ID da unidade"
+    },
+    "box_name": {
+      "type": "string",
+      "description": "Nome da unidade"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data do plant\u00e3o"
+    },
+    "start_time": {
+      "type": "string",
+      "description": "Hora in\u00edcio (HH:mm)"
+    },
+    "end_time": {
+      "type": "string",
+      "description": "Hora fim (HH:mm)"
+    },
+    "slots": {
+      "type": "number",
+      "default": 1,
+      "description": "N\u00ba de vagas"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "confirmed",
+        "closed"
+      ],
+      "default": "open",
+      "description": "Status do plant\u00e3o"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs dos personais candidatos"
+    },
+    "confirmed_personal_id": {
+      "type": "string",
+      "description": "Personal confirmado"
+    },
+    "confirmed_personal_name": {
+      "type": "string",
+      "description": "Nome do personal confirmado"
+    }
+  },
+  "required": [
+    "box_id",
+    "box_name",
+    "date",
+    "start_time",
+    "end_time"
+  ]
+}

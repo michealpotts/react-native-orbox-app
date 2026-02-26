@@ -1,0 +1,52 @@
+{
+  "name": "SupportTicket",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email do usu\u00e1rio"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Nome do usu\u00e1rio"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Assunto"
+    },
+    "message": {
+      "type": "string",
+      "description": "Mensagem"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "access",
+        "payment",
+        "equipment",
+        "general"
+      ],
+      "default": "general",
+      "description": "Categoria"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "in_progress",
+        "resolved",
+        "closed"
+      ],
+      "default": "open",
+      "description": "Status do ticket"
+    },
+    "response": {
+      "type": "string",
+      "description": "Resposta do suporte"
+    }
+  },
+  "required": [
+    "subject",
+    "message"
+  ]
+}

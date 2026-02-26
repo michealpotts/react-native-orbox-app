@@ -1,0 +1,90 @@
+{
+  "name": "Booking",
+  "type": "object",
+  "properties": {
+    "box_id": {
+      "type": "string",
+      "description": "ID do box reservado"
+    },
+    "box_name": {
+      "type": "string",
+      "description": "Nome do box"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email do usu\u00e1rio"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Nome do usu\u00e1rio"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da reserva"
+    },
+    "start_time": {
+      "type": "string",
+      "description": "Hora de in\u00edcio (HH:mm)"
+    },
+    "end_time": {
+      "type": "string",
+      "description": "Hora de fim (HH:mm)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "active",
+        "completed",
+        "cancelled"
+      ],
+      "default": "confirmed",
+      "description": "Status da reserva"
+    },
+    "total_price": {
+      "type": "number",
+      "description": "Valor total"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "credit_card",
+        "pix",
+        "credits"
+      ],
+      "default": "credit_card",
+      "description": "M\u00e9todo de pagamento"
+    },
+    "access_code": {
+      "type": "string",
+      "description": "C\u00f3digo de acesso digital"
+    },
+    "checked_in": {
+      "type": "boolean",
+      "default": false,
+      "description": "Check-in realizado"
+    },
+    "checked_out": {
+      "type": "boolean",
+      "default": false,
+      "description": "Check-out realizado"
+    },
+    "check_in_time": {
+      "type": "string",
+      "description": "Hora do check-in"
+    },
+    "check_out_time": {
+      "type": "string",
+      "description": "Hora do check-out"
+    }
+  },
+  "required": [
+    "box_id",
+    "box_name",
+    "date",
+    "start_time",
+    "end_time",
+    "total_price"
+  ]
+}

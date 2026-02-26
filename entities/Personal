@@ -1,0 +1,105 @@
+{
+  "name": "Personal",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email do usu\u00e1rio vinculado"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Nome completo"
+    },
+    "cref": {
+      "type": "string",
+      "description": "N\u00famero CREF"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Apresenta\u00e7\u00e3o profissional"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "Foto de perfil"
+    },
+    "document_url": {
+      "type": "string",
+      "description": "Documento CREF upload"
+    },
+    "specialties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Especialidades"
+    },
+    "boxes_interest": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs das unidades de interesse"
+    },
+    "availability": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Dias/hor\u00e1rios dispon\u00edveis"
+    },
+    "interested_in_plantao": {
+      "type": "boolean",
+      "default": false,
+      "description": "Interesse em plant\u00f5es"
+    },
+    "price_per_session": {
+      "type": "number",
+      "description": "Valor por sess\u00e3o (R$)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "active",
+        "suspended"
+      ],
+      "default": "pending",
+      "description": "Status do cadastro"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "trainee",
+        "certified",
+        "premium"
+      ],
+      "default": "trainee",
+      "description": "N\u00edvel profissional"
+    },
+    "total_sessions": {
+      "type": "number",
+      "default": 0,
+      "description": "Total de sess\u00f5es realizadas"
+    },
+    "average_rating": {
+      "type": "number",
+      "default": 0,
+      "description": "Nota m\u00e9dia"
+    },
+    "total_ratings": {
+      "type": "number",
+      "default": 0,
+      "description": "Total de avalia\u00e7\u00f5es"
+    },
+    "total_earnings": {
+      "type": "number",
+      "default": 0,
+      "description": "Ganhos totais"
+    }
+  },
+  "required": [
+    "full_name",
+    "cref",
+    "price_per_session"
+  ]
+}
